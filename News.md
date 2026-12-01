@@ -1,4 +1,25 @@
 
+# Custom agent and Business Central AI resource models updated
+
+**Custom agents in Business Central are moving to newer GPT-5.6-Ceres and GPT-6-Luna models**
+
+In late November and early December, the AI models used for agent execution are being updated to GPT-5.6-Ceres and GPT-6-Luna, bringing improved quality and performance.
+
+The update is rolled out gradually to environments across all regions. You can check whether an environment has the updated agent models in either of these ways:
+
+- On the **Agents** page, select **Related** > **Agent Models**. The **Agent Models** page shows available models, models pending obsolescence, and retired models.
+- In the agent design experience in a sandbox environment, open the agent configuration page and select Model in the Agent Model section.
+
+While we don't expect significant impact on agents from this change, we strongly recommend evaluating your custom agents after their models have been updated to verify behavior and accuracy, and updating their instructions if needed. The new models can't be evaluated in an environment before that environment receives the update.
+
+**Business Central AI resources are moving to the GPT-5.6-Ceres chat model**
+
+If you're building features using the Business Central developer tools for Copilot and access models through Business Central AI resources, your features will use the newer GPT-5.6-Ceres chat model, bringing improved quality and performance. The update is rolling out gradually to environments across all regions.
+
+While we don't expect significant regressions from this change, we strongly recommend evaluating your features after the update to verify their behavior and accuracy, and updating your prompt instructions if needed.
+
+If you use your own Azure OpenAI subscription to access models of your choice, this change doesn't affect you.
+
 # 2026-10-19 Business Central is transitioning to .NET 10
 
 As part of our continued investment in the Business Central platform, we are transitioning supported Business Central releases from .NET 8 to .NET 10, across both Business Central online and on-premises deployments.
