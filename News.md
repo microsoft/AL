@@ -7,8 +7,8 @@ In late November and early December, the AI models used for agent execution are 
 
 The update is rolled out gradually to environments across all regions. You can check whether an environment has the updated agent models in either of these ways:
 
-- On the **Agents** page, select **Related** > **Agent Models**. The **Agent Models** page shows available models, models pending obsolescence, and retired models.
-- In the agent design experience in a sandbox environment, open the agent configuration page and select Model in the Agent Model section.
+- On the **Agents** page, choose **Related** > **Agent Models**. The **Agent Models** page shows available models, models pending obsolescence, and retired models.
+- In the agent design experience in a sandbox environment, open the **Agent Configuration** page and choose **Model** in the Agent Model section.
 
 While we don't expect significant impact on agents from this change, we strongly recommend evaluating your custom agents after their models have been updated to verify behavior and accuracy, and updating their instructions if needed. The new models can't be evaluated in an environment before that environment receives the update.
 
