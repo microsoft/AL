@@ -1,5 +1,5 @@
 
-# Custom agent and Business Central AI resource models updated
+# 2026-12-01 Custom agent and Business Central AI resource models updated
 
 **Custom agents in Business Central are moving to newer GPT-5.6-Ceres and GPT-6-Luna models**
 
