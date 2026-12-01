@@ -1,7 +1,7 @@
 
 # 2026-12-01 Custom agent and Business Central AI resource models updated
 
-**Custom agents in Business Central are moving to newer GPT-5.6-Ceres and GPT-6-Luna models**
+**Custom agents in Business Central are moving to GPT-5.6-Ceres and GPT-6-Luna models**
 
 In late November and early December, the AI models used for agent execution are being updated to GPT-5.6-Ceres and GPT-6-Luna, bringing improved quality and performance.
 
@@ -14,9 +14,9 @@ While we don't expect significant impact on agents from this change, we strongly
 
 **Business Central AI resources are moving to the GPT-5.6-Ceres chat model**
 
-If you're building features using the Business Central developer tools for Copilot and access models through Business Central AI resources, your features will use the newer GPT-5.6-Ceres chat model, bringing improved quality and performance. The update is rolling out gradually to environments across all regions.
+If you're building features using the Business Central AI development toolkit and access models through Business Central AI resources, your features will use the newer GPT-5.6-Ceres chat model, bringing improved quality and performance. The update is rolling out gradually to environments across all regions.
 
-While we don't expect significant regressions from this change, we strongly recommend evaluating your features after the update to verify their behavior and accuracy, and updating your prompt instructions if needed.
+While we also don't expect significant regressions from this change, we strongly recommend evaluating your features after the update to verify their behavior and accuracy, and updating your prompt instructions if needed.
 
 If you use your own Azure OpenAI subscription to access models of your choice, this change doesn't affect you.
 
